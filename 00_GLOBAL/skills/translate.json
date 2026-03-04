@@ -1,0 +1,7 @@
+{
+  "name": "translate",
+  "description": "多语言翻译（中/日/英），保持专业术语一致性",
+  "input": {"content": "原文", "target_lang": "目标语言"},
+  "output": {"translated": "翻译结果"},
+  "prompt": "请将以下内容翻译为 {{target_lang}}：\n\n{{content}}\n\n要求：\n1. 保持专业术语准确\n2. 适配目标语言的表达习惯\n3. 营销/技术类内容保持专业度"
+}

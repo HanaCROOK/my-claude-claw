@@ -1,0 +1,7 @@
+{
+  "name": "fetch_content",
+  "description": "获取/读取指定内容源（URL、本地文件、粘贴文本）",
+  "input": {"content_source": "URL或文本内容"},
+  "output": {"content": "提取的原始内容"},
+  "prompt": "请读取以下内容源并提取核心文本内容：\n\n{{content_source}}\n\n要求：保留原文结构，去除无关噪音（广告、导航等）。"
+}

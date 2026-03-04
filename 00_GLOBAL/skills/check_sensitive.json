@@ -1,0 +1,7 @@
+{
+  "name": "check_sensitive",
+  "description": "检测并替换违禁词/极限词",
+  "input": {"content": "待检测内容"},
+  "output": {"checked": "检测后内容", "replaced": []},
+  "prompt": "请检查以下内容中的违禁词和极限词：\n\n{{content}}\n\n检查范围：\n1. 广告法极限词（最、第一、顶级等）\n2. 平台敏感词\n3. 医疗/金融类违规表述\n\n输出替换后的内容，并列出所有替换项。"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "rewrite_content",
+  "description": "对内容进行深度改写/洗稿（保留核心，换表达）",
+  "input": {"content": "原始内容", "style": "目标风格"},
+  "output": {"rewritten": "改写后内容"},
+  "prompt": "请对以下内容进行深度改写：\n\n目标风格: {{style}}\n\n原文:\n{{content}}\n\n要求：\n1. 全部换句式、换顺序、换表达\n2. 保留核心信息不变\n3. 加入个人视角和体验感\n4. 符合目标风格要求"
+}

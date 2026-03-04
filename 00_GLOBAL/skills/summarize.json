@@ -1,0 +1,7 @@
+{
+  "name": "summarize",
+  "description": "生成内容摘要（可指定长度和语言）",
+  "input": {"content": "待总结内容", "length": "目标字数", "lang": "输出语言"},
+  "output": {"summary": "摘要"},
+  "prompt": "请为以下内容生成摘要：\n\n{{content}}\n\n要求：\n- 约 {{length}} 字\n- 输出语言: {{lang}}\n- 保留关键信息和数据\n- 结构清晰"
+}

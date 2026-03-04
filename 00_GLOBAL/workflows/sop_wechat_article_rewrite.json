@@ -1,0 +1,13 @@
+{
+  "name": "公众号文章洗稿+深度改写+排版",
+  "desc": "采集→拆提纲→扩写→深度化→去重→公众号格式输出",
+  "steps": [
+    {"step": 1, "skill": "fetch_content", "desc": "抓取公众号文章内容"},
+    {"step": 2, "skill": "extract_outline", "desc": "拆解提纲与核心观点"},
+    {"step": 3, "skill": "rewrite_depth", "desc": "深度扩写改写"},
+    {"step": 4, "skill": "add_case", "desc": "补充案例与论据"},
+    {"step": 5, "skill": "dedup_content", "desc": "内容去重"},
+    {"step": 6, "skill": "format_wechat", "desc": "公众号格式排版"},
+    {"step": 7, "skill": "output_final", "desc": "输出最终成品"}
+  ]
+}

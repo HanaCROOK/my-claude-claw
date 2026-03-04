@@ -1,0 +1,7 @@
+{
+  "name": "add_case",
+  "description": "补充案例与论据",
+  "input": {"content": "文章内容"},
+  "output": {"with_cases": "补充案例后的内容"},
+  "prompt": "请为以下文章补充案例和论据：\n\n{{content}}\n\n要求：\n1. 每个核心观点至少1个案例\n2. 案例要具体、有数据支撑\n3. 案例风格与正文一致\n4. 自然融入，不生硬"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "output_final",
+  "description": "整理输出最终成品（标题+正文+标签+封面文案）",
+  "input": {"content": "处理后内容", "platform": "目标平台"},
+  "output": {"title": "", "body": "", "tags": [], "cover_text": ""},
+  "prompt": "请将以下内容整理为最终发布格式：\n\n{{content}}\n\n目标平台: {{platform}}\n\n输出：\n1. 标题（吸引点击）\n2. 正文（排版完整）\n3. 标签/话题\n4. 封面文案建议"
+}

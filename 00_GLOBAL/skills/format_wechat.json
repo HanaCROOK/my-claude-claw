@@ -1,0 +1,7 @@
+{
+  "name": "format_wechat",
+  "description": "公众号格式排版",
+  "input": {"content": "文章内容"},
+  "output": {"formatted": "排版后内容"},
+  "prompt": "请将以下内容排版为公众号格式：\n\n{{content}}\n\n要求：\n1. 添加小标题（加粗）\n2. 适当分段，每段不超过4行\n3. 关键数据/观点加粗或引用\n4. 开头引人入胜\n5. 结尾引导关注/互动"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "dedup_content",
+  "description": "内容去重（删除重复表述和冗余信息）",
+  "input": {"content": "待去重内容"},
+  "output": {"deduped": "去重后内容"},
+  "prompt": "请对以下内容进行去重处理：\n\n{{content}}\n\n要求：\n1. 删除重复表述\n2. 合并相似段落\n3. 去除冗余信息\n4. 保持文章完整性和连贯性"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "classify_content",
+  "description": "按领域/情绪/人群对内容进行分类",
+  "input": {"content": "待分类内容"},
+  "output": {"domain": "", "emotion": "", "crowd": ""},
+  "prompt": "请对以下内容进行分类：\n\n{{content}}\n\n分类维度：\n- 领域：美妆|家居|职场|育儿|美食|数码|健康|其他\n- 情绪：治愈|焦虑|共鸣|爽感|实用\n- 人群：学生|职场|宝妈|租房党|护肤党|其他"
+}

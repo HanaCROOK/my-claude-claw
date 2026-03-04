@@ -1,0 +1,26 @@
+{
+  "name": "project_example",
+  "description": "Example project for demonstration",
+  "status": "active",
+  "github": "",
+  "modules": [
+    {
+      "name": "module_a",
+      "type": "local",
+      "description": "Example local module",
+      "status": "active",
+      "path": "./modules/module_a"
+    },
+    {
+      "name": "module_b",
+      "type": "link",
+      "description": "Example linked external module",
+      "status": "active",
+      "path": "C:/path/to/external/project"
+    }
+  ],
+  "routing_keywords": {
+    "module_a": ["keyword1", "keyword2", "example"],
+    "module_b": ["external", "linked", "other"]
+  }
+}

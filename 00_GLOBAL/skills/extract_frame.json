@@ -1,0 +1,7 @@
+{
+  "name": "extract_frame",
+  "description": "提取内容框架：标题、结构、卖点、标签",
+  "input": {"content": "原始内容"},
+  "output": {"title": "", "outline": [], "keywords": [], "selling_points": []},
+  "prompt": "请从以下内容中提取框架信息：\n\n{{content}}\n\n输出：\n1. 标题\n2. 内容大纲（分段）\n3. 核心卖点\n4. 关键词/标签\n5. 目标受众"
+}

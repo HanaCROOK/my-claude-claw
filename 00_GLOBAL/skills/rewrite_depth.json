@@ -1,0 +1,7 @@
+{
+  "name": "rewrite_depth",
+  "description": "深度扩写改写（适合公众号等长文平台）",
+  "input": {"content": "原始内容", "outline": "目标提纲"},
+  "output": {"rewritten": "深度改写内容"},
+  "prompt": "请对以下内容进行深度扩写改写：\n\n原文：\n{{content}}\n\n参考提纲：\n{{outline}}\n\n要求：\n1. 重新梳理逻辑\n2. 增加深度分析\n3. 补充案例和数据\n4. 段落清晰，适合深度阅读"
+}

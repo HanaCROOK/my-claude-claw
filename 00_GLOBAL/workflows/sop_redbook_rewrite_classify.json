@@ -1,0 +1,13 @@
+{
+  "name": "小红书爆文洗稿+分类+发布",
+  "desc": "从采集爆款→拆解→洗稿→文风转换→分类→违禁词检测→输出成品",
+  "steps": [
+    {"step": 1, "skill": "fetch_content", "desc": "抓取小红书链接/文本"},
+    {"step": 2, "skill": "extract_frame", "desc": "提取标题、结构、卖点、标签"},
+    {"step": 3, "skill": "classify_content", "desc": "按领域/情绪/人群分类"},
+    {"step": 4, "skill": "rewrite_content", "desc": "AI洗稿，去重、换逻辑、加个人体验"},
+    {"step": 5, "skill": "apply_style", "desc": "套用小红书文风：短句+emoji+分段"},
+    {"step": 6, "skill": "check_sensitive", "desc": "违禁词/极限词检测与替换"},
+    {"step": 7, "skill": "output_final", "desc": "输出标题+正文+标签+封面文案"}
+  ]
+}

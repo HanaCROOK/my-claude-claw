@@ -1,0 +1,7 @@
+{
+  "name": "apply_style",
+  "description": "将内容转换为指定平台风格",
+  "input": {"content": "原始内容", "style": "目标风格"},
+  "output": {"styled": "风格化内容"},
+  "prompt": "请将以下内容转换为 {{style}} 风格：\n\n{{content}}\n\n注意适配平台表达习惯、排版格式、语气语调。"
+}

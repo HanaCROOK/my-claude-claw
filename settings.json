@@ -1,0 +1,6 @@
+{
+  "data_root": "./",
+  "workspace_root": "",
+  "agent_transcripts": "",
+  "note": "data_root: Data directory, can point to external drive (e.g. D:\\AI_DATA). './' means same as code directory. workspace_root: Cursor workspace root for generating .cursor/rules. agent_transcripts: Cursor conversation records directory."
+}
